@@ -19,6 +19,9 @@ var jan = new Developer(
 ## Recent pull requests
 
 <!-- recent_prs starts -->
+- **apache/avro-rs**: [perf: Avoid name lookups and hashing for record fields in schema order](https://github.com/apache/avro-rs/pull/753) (in review) · 2026-11-28
+- **apache/avro-rs**: [fix: Don't let a record field alias shadow the name of another field](https://github.com/apache/avro-rs/pull/752) (in review) · 2026-11-28
+- **apache/avro-rs**: [fix: Don't count map entries as written bytes when serializing a map as a record](https://github.com/apache/avro-rs/pull/751) (in review) · 2026-11-28
 - **apache/avro-rs**: [feat: Add the Avro JSON encoding for writing serde types](https://github.com/apache/avro-rs/pull/750) (in review) · 2026-11-28
 - **finos/fluxnova-bpm-platform**: [fix(dmn-model): map the fluxnova namespace to the camunda namespace](https://github.com/finos/fluxnova-bpm-platform/pull/388) (in review) · 2026-11-14
 - **finos/fluxnova-plugins**: [Keycloak identity provider](https://github.com/finos/fluxnova-plugins/pull/71) (in review) · 2026-11-13
@@ -31,7 +34,4 @@ var jan = new Developer(
 - **spring-projects/spring-boot**: [Package manifest attributes are missing for nested jars without directory entries](https://github.com/spring-projects/spring-boot/pull/52244) · 2026-10-17
 - **spring-projects/spring-kafka**: [GH-4737: Ignore back offs in maxRecoveryFailures](https://github.com/spring-projects/spring-kafka/pull/4738) · 2026-10-14
 - **debezium/debezium**: [debezium/dbz#2816 Cancel polling tasks that start right before the en…](https://github.com/debezium/debezium/pull/8196) · 2026-10-09
-- **debezium/debezium**: [debezium/dbz#2738 Handle XA START and XA_PREPARE as transaction boundaries](https://github.com/debezium/debezium/pull/8139) · 2026-10-08
-- **ansible/ansible**: [Fix crash on no_log options with non-string defaults](https://github.com/ansible/ansible/pull/87624) · 2026-10-07
-- **tree-sitter/tree-sitter-php**: [feat: support clone with arguments](https://github.com/tree-sitter/tree-sitter-php/pull/306) · 2026-10-06
 <!-- recent_prs ends -->
