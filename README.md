@@ -19,6 +19,7 @@ var jan = new Developer(
 ## Recent pull requests
 
 <!-- recent_prs starts -->
+- **apache/avro-rs**: [feat: Add the Avro JSON encoding for writing serde types](https://github.com/apache/avro-rs/pull/750) (in review) · 2026-11-28
 - **finos/fluxnova-bpm-platform**: [fix(dmn-model): map the fluxnova namespace to the camunda namespace](https://github.com/finos/fluxnova-bpm-platform/pull/388) (in review) · 2026-11-14
 - **finos/fluxnova-plugins**: [Keycloak identity provider](https://github.com/finos/fluxnova-plugins/pull/71) (in review) · 2026-11-13
 - **finos/fluxnova-feel-scala**: [fix(feel-engine): reuse root context across evaluations](https://github.com/finos/fluxnova-feel-scala/pull/59) (in review) · 2026-11-13
@@ -33,5 +34,4 @@ var jan = new Developer(
 - **debezium/debezium**: [debezium/dbz#2738 Handle XA START and XA_PREPARE as transaction boundaries](https://github.com/debezium/debezium/pull/8139) · 2026-10-08
 - **ansible/ansible**: [Fix crash on no_log options with non-string defaults](https://github.com/ansible/ansible/pull/87624) · 2026-10-07
 - **tree-sitter/tree-sitter-php**: [feat: support clone with arguments](https://github.com/tree-sitter/tree-sitter-php/pull/306) · 2026-10-06
-- **infection/infection**: [perf(ast): Clone the AST only once per mutant](https://github.com/infection/infection/pull/3609) · 2026-10-02
 <!-- recent_prs ends -->
