@@ -19,6 +19,7 @@ var jan = new Developer(
 ## Recent pull requests
 
 <!-- recent_prs starts -->
+- **apache/avro-rs**: [perf: Use rustc-hash for the out-of-order buffer of the record serializer](https://github.com/apache/avro-rs/pull/754) · 2026-11-29
 - **apache/avro-rs**: [fix: Don't count map entries as written bytes when serializing a map as a record](https://github.com/apache/avro-rs/pull/751) · 2026-11-29
 - **apache/avro-rs**: [perf: Avoid name lookups and hashing for record fields in schema order](https://github.com/apache/avro-rs/pull/753) (in review) · 2026-11-28
 - **apache/avro-rs**: [fix: Don't let a record field alias shadow the name of another field](https://github.com/apache/avro-rs/pull/752) (in review) · 2026-11-28
@@ -33,5 +34,4 @@ var jan = new Developer(
 - **spring-projects/spring-boot**: [Logback ColorConverter unnecessarily parses its options for every log event](https://github.com/spring-projects/spring-boot/pull/52228) · 2026-10-17
 - **spring-projects/spring-boot**: [Package manifest attributes are missing for nested jars without directory entries](https://github.com/spring-projects/spring-boot/pull/52244) · 2026-10-17
 - **spring-projects/spring-kafka**: [GH-4737: Ignore back offs in maxRecoveryFailures](https://github.com/spring-projects/spring-kafka/pull/4738) · 2026-10-14
-- **debezium/debezium**: [debezium/dbz#2816 Cancel polling tasks that start right before the en…](https://github.com/debezium/debezium/pull/8196) · 2026-10-09
 <!-- recent_prs ends -->
