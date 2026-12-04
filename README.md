@@ -19,6 +19,8 @@ var jan = new Developer(
 ## Recent pull requests
 
 <!-- recent_prs starts -->
+- **HdrHistogram/HdrHistogram_rust**: [fix: consume all of a V2 + DEFLATE histogram when deserializing](https://github.com/HdrHistogram/HdrHistogram_rust/pull/165) (in review) · 2026-12-03
+- **HdrHistogram/HdrHistogram_rust**: [fix: reject payloads that can't fit the histogram when deserializing](https://github.com/HdrHistogram/HdrHistogram_rust/pull/164) (in review) · 2026-12-03
 - **finos/fluxnova-bpm-platform**: [fix(dmn-model): map the fluxnova namespace to the camunda namespace](https://github.com/finos/fluxnova-bpm-platform/pull/388) · 2026-12-01
 - **apache/avro-rs**: [perf: Use rustc-hash for the out-of-order buffer of the record serializer](https://github.com/apache/avro-rs/pull/754) · 2026-11-29
 - **apache/avro-rs**: [fix: Don't count map entries as written bytes when serializing a map as a record](https://github.com/apache/avro-rs/pull/751) · 2026-11-29
@@ -32,6 +34,4 @@ var jan = new Developer(
 - **spring-projects/spring-boot**: [JarUrlClassLoader rejects valid class names since #52271](https://github.com/spring-projects/spring-boot/pull/52284) · 2026-10-18
 - **spring-projects/spring-boot**: [Improve uber jar performance by looking up classes and resources directly in nested jars](https://github.com/spring-projects/spring-boot/pull/52246) · 2026-10-17
 - **spring-projects/spring-boot**: [Logback ColorConverter unnecessarily parses its options for every log event](https://github.com/spring-projects/spring-boot/pull/52228) · 2026-10-17
-- **spring-projects/spring-boot**: [Package manifest attributes are missing for nested jars without directory entries](https://github.com/spring-projects/spring-boot/pull/52244) · 2026-10-17
-- **spring-projects/spring-kafka**: [GH-4737: Ignore back offs in maxRecoveryFailures](https://github.com/spring-projects/spring-kafka/pull/4738) · 2026-10-14
 <!-- recent_prs ends -->
