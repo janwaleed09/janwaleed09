@@ -19,6 +19,9 @@ var jan = new Developer(
 ## Recent pull requests
 
 <!-- recent_prs starts -->
+- **spring-projects/spring-boot**: [DevTools restart waits up to 30 seconds for open requests](https://github.com/spring-projects/spring-boot/pull/53286) (in review) · 2026-12-27
+- **spring-projects/spring-framework**: [Propagate write errors after response is committed](https://github.com/spring-projects/spring-framework/pull/37952) (in review) · 2026-12-27
+- **spring-projects/spring-framework**: [Ignore result of cancelled Callable on async timeout](https://github.com/spring-projects/spring-framework/pull/37951) (in review) · 2026-12-27
 - **apache/avro-rs**: [perf: Avoid name lookups and hashing for record fields in schema order](https://github.com/apache/avro-rs/pull/753) · 2026-12-09
 - **apache/avro-rs**: [fix: Resolve record field names and aliases through one lookup table](https://github.com/apache/avro-rs/pull/752) · 2026-12-09
 - **HdrHistogram/HdrHistogram_rust**: [fix: consume all of a V2 + DEFLATE histogram when deserializing](https://github.com/HdrHistogram/HdrHistogram_rust/pull/165) (in review) · 2026-12-03
@@ -31,7 +34,4 @@ var jan = new Developer(
 - **finos/fluxnova-feel-scala**: [fix(feel-engine): reuse root context across evaluations](https://github.com/finos/fluxnova-feel-scala/pull/59) (in review) · 2026-11-13
 - **moby/buildkit**: [cache: fix content hash leak for removed records](https://github.com/moby/buildkit/pull/7264) · 2026-11-03
 - **spring-projects/spring-boot**: [Apply the readAllBytes() optimization to deflated nested jar entries](https://github.com/spring-projects/spring-boot/pull/52285) · 2026-10-18
-- **spring-projects/spring-boot**: [JarUrlClassLoader rejects valid class names since #52271](https://github.com/spring-projects/spring-boot/pull/52284) · 2026-10-18
-- **spring-projects/spring-boot**: [Improve uber jar performance by looking up classes and resources directly in nested jars](https://github.com/spring-projects/spring-boot/pull/52246) · 2026-10-17
-- **spring-projects/spring-boot**: [Logback ColorConverter unnecessarily parses its options for every log event](https://github.com/spring-projects/spring-boot/pull/52228) · 2026-10-17
 <!-- recent_prs ends -->
